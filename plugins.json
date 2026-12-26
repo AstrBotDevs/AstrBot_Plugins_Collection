@@ -13251,5 +13251,11 @@
     "desc": "过滤消息段中的think",
     "repo": "https://github.com/zgojin/astrbot_plugin_thinkTags",
     "category": "utilities"
+  },
+  "astrbot_plugin_vertin": {
+    "display_name": "重返未来1999",
+    "desc": "重返未来1999查询（公告/壁纸/视频/音乐/兑换码/活动/共鸣码/心相/狂想/站位/关系/动作/NPC）",
+    "author": "szh71116-commits",
+    "repo": "https://github.com/szh71116-commits/astrbot_plugin_vertin"
   }
 }
