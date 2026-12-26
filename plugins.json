@@ -13251,5 +13251,11 @@
     "desc": "过滤消息段中的think",
     "repo": "https://github.com/zgojin/astrbot_plugin_thinkTags",
     "category": "utilities"
+  },
+  "astrbot_plugin_yucun": {
+    "display_name": "预存",
+    "desc": "群内预存管理系统：预存充值/扣费、授权续费、代理管理、卡密、赠送规则、积分、会员卡、排行榜、经营报表",
+    "author": "szh71116-commits",
+    "repo": "https://github.com/szh71116-commits/astrbot_plugin_yucun"
   }
 }
