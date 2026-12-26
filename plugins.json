@@ -13257,5 +13257,11 @@
     "desc": "重返未来1999查询（公告/壁纸/视频/音乐/兑换码/活动/共鸣码/心相/狂想/站位/关系/动作/NPC）",
     "author": "szh71116-commits",
     "repo": "https://github.com/szh71116-commits/astrbot_plugin_vertin"
+  },
+  "astrbot_plugin_balance_simple": {
+    "display_name": "简易余额系统",
+    "desc": "余额+授权+代理管理系统：存/扣余额、到期提醒、代理/副代理、负数额度、授权卡密/余额卡密、导出 xlsx",
+    "author": "szh71116-commits",
+    "repo": "https://github.com/szh71116-commits/astrbot_plugin_balance_simple"
   }
 }
